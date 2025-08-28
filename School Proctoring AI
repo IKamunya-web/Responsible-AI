@@ -1,0 +1,27 @@
+When AI Gets It Wrong: The Case of Biased Proctoring
+Artificial intelligence is increasingly used in education, from personalized learning to exam proctoring. While the intention is often to improve fairness and efficiency, what happens when these systems mistakenly accuse students? Let's explore the concerning scenario of proctoring AI flagging neurodivergent students for "cheating."
+
+What's Happening: The AI's Narrow View of "Normal" 🤖
+Imagine an AI-powered proctoring system designed to detect cheating during online exams. This system meticulously tracks student behavior, particularly eye movements. It has been "trained" on vast amounts of data, learning to associate certain patterns—like rapid eye darting or looking away from the screen—with academic dishonesty.
+
+The core issue arises because this AI operates on a narrow definition of "normal" student behavior. It essentially builds a profile of how an "average" student behaves during an exam. When a student's eye movements deviate from this learned norm, the AI flags them.
+
+What's Problematic: The Unjust Consequences 💔
+This seemingly straightforward approach becomes deeply problematic when it encounters neurodivergent students:
+
+Misinterpretation of Natural Behaviors: Neurodivergent individuals (e.g., those with ADHD, autism, or dyslexia) often exhibit different patterns of focus, concentration, or sensory processing. They might naturally look away to concentrate, process information differently, or have involuntary movements that are simply part of their neurology, not an attempt to cheat. The AI, lacking this critical context, mistakes these natural behaviors for suspicious activity.
+
+Unfairness and Distress: Being falsely accused of cheating is incredibly stressful and damaging to a student's academic standing and mental well-being. It undermines their trust in the educational system and creates an inequitable learning environment.
+
+Exacerbating Inequalities: This bias disproportionately affects already marginalized groups, creating additional barriers for neurodivergent students in their educational journey.
+
+Privacy Concerns: Proctoring software often collects highly sensitive biometric data. Misinterpretations of this data raise questions about data accuracy, security, and the potential for misuse.
+
+Lack of Trust: When students feel unfairly scrutinized by technology, it erodes trust in AI systems and the institutions that deploy them.
+
+One Responsible Improvement Idea: Empathy In Algorithms ❤️
+To make proctoring AI more responsible and inclusive, we need to inject empathy into its design. A crucial improvement is to incorporate diverse behavioral datasets and allow for configurable sensitivity.
+
+Diverse Training Data: The AI should be trained on datasets that explicitly include and account for the wide spectrum of human behaviors, including those of neurodivergent individuals. This means gathering data from a diverse group of students, with input from educators and specialists in neurodiversity, to teach the AI what non-cheating looks like across various cognitive styles.
+
+Adjustable Sensitivity & Contextual Overrides: Instead of a rigid pass/fail system, the AI could flag behaviors as "potential anomalies" rather than "cheating." Furthermore, systems should allow for individualized adjustments or manual overrides based on a student's known accommodations or specific needs. This moves from automated accusation to providing data that human proctors can interpret with empathy and context.
